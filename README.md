@@ -33,7 +33,7 @@
 No manual cloning. No terminal guesswork. **Click the Copy icon on the box below**, paste it into **Antigravity, Claude Code, Cursor, or OpenAI Codex**, and hit Enter — your AI installs ACE, verifies the setup, and launches your Chief Executive automatically:
 
 ```text
-Install and set up ACE (Automation Chief Executive) from https://github.com/Hatchuuuu/Automation-Cheif-Executive-ACE-.git on my computer:
+Install and set up ACE (Automation Chief Executive) from https://github.com/Hatchuuuu/Ace.git on my computer:
 1. Clone the repo into a clean "ACE" folder on my Desktop (or download & extract it if git is unavailable).
 2. Run the non-interactive installer: "1_Install_ACE_Skill.bat --no-pause" on Windows, or "bash install_ace.sh" on macOS/Linux (this installs Python dependencies into .venv and copies skills/ace-social-manager into my AI skills directory with ace_workspace.txt linked).
 3. Verify the installation with ace_doctor.py --offline.
@@ -52,7 +52,7 @@ run automation
 
 1. Clone or click **`<> Code → Download ZIP`**:
    ```bash
-   git clone https://github.com/Hatchuuuu/Automation-Cheif-Executive-ACE-.git ACE
+   git clone https://github.com/Hatchuuuu/Ace.git ACE
    cd ACE
    ```
 2. **Windows:** Double-click `1_Install_ACE_Skill.bat`, then `2_Setup_My_Channel.bat`.
