@@ -28,26 +28,22 @@
 
 <a id="install-with-ai"></a>
 
-## Install in 1 Paste (Let Your AI Do Everything)
+## Quick Install (1 Command)
 
-No manual cloning. No terminal guesswork. **Click the Copy icon on the box below**, paste it into **Antigravity, Claude Code, Cursor, or OpenAI Codex**, and hit Enter — your AI installs ACE, verifies the setup, and launches your Chief Executive automatically:
+Install ACE directly into your AI agent (Antigravity, Claude Code, Cursor, Codex):
 
-```text
-Install and set up ACE (Automation Chief Executive) from https://github.com/Hatchuuuu/Ace.git on my computer:
-1. Clone the repo into a clean "ACE" folder on my Desktop (or download & extract it if git is unavailable).
-2. Run the non-interactive installer: "1_Install_ACE_Skill.bat --no-pause" on Windows, or "bash install_ace.sh" on macOS/Linux (this installs Python dependencies into .venv and copies skills/ace-social-manager into my AI skills directory with ace_workspace.txt linked).
-3. Verify the installation with ace_doctor.py --offline.
-4. Read skills/ace-social-manager/SKILL.md and immediately start ACE in "run automation" mode — remember I am the Boss and you are ACE (my Automation Chief Executive). Guide me step-by-step like a complete beginner (and let me start planning niche, live trends, topics, and scripts right away even if I have not connected a Page yet).
+```bash
+npx skills add Hatchuuuu/Ace
 ```
 
-After that one paste, open **any new AI conversation** anytime and simply type:
+Then open **any new AI conversation** and type:
 
 ```text
 run automation
 ```
 
 <details>
-  <summary><strong>Prefer Manual Install? (Download ZIP or Git Clone)</strong></summary>
+  <summary><strong>No Node.js / Prefer 1-Click Installer? (Windows &amp; macOS/Linux)</strong></summary>
   <br />
 
 1. Clone or click **`<> Code → Download ZIP`**:
