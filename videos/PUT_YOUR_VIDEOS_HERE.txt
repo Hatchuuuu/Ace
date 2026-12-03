@@ -1,0 +1,24 @@
+====================================================================
+  ACE - VIDEO DROP FOLDER
+====================================================================
+
+Drop your finished short videos (.mp4 / .mov) in this folder!
+
+Recommended naming (makes auto-numbering & covers super clean):
+  EP01_why_you_wake_up_at_3am.mp4
+  EP02_the_doorway_effect.mp4
+  EP03_why_your_brain_replays_cringe.mp4
+
+What ACE does automatically with videos in this folder:
+  1. Runs Pre-Upload Video QA & Auto-Fix (dead-silence & loudness gate)
+     (Tools\4_Video_QA_And_AutoFix.bat)
+  2. Generates viral captions, hooks, hashtags & pinned comments
+     (Tools\5_Generate_Captions.bat)
+  3. Extracts the sharpest real video frame and creates a pro
+     9:16 Reels/Shorts cover (Tools\6_Make_Reel_Covers.bat)
+  4. Schedules Public Reels/Shorts at your target audience's
+     prime-time hours via Zernio + builds a free Meta Business
+     Suite overflow queue (Tools\7_Auto_Schedule_Reels.bat)
+
+Note: Video files inside this folder are ignored by Git so your
+personal videos are NEVER uploaded to GitHub.

@@ -1,0 +1,35 @@
+{
+  "channel_name": "My Channel",
+  "creator_name": "Boss",
+  "niche": "faceless storytelling",
+  "sub_niche": "everyday psychology & relatable short stories",
+  "platforms": [
+    "facebook_reels",
+    "youtube_shorts"
+  ],
+  "target_country": "US",
+  "target_timezone": "America/New_York",
+  "local_timezone": "Asia/Manila",
+  "language": "English",
+  "content_style": "faceless",
+  "brand_voice": "punchy, curiosity-driven, plain English, zero clickbait",
+  "posting_slots_target_tz": [
+    "08:30",
+    "12:30",
+    "18:30"
+  ],
+  "goals": {
+    "tier_1_views": 30000,
+    "tier_2_views": 100000,
+    "tier_3_views": 1000000,
+    "follower_goal": 10000
+  },
+  "series_prefix": "EP",
+  "default_hashtags": [
+    "#Reels",
+    "#Shorts",
+    "#Storytime"
+  ],
+  "videos_dir": "videos",
+  "setup_completed": false
+}

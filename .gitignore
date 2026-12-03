@@ -1,0 +1,43 @@
+# ==============================================================================
+# ACE (Automation Chief Executive) - Strict Privacy & Secret Protection
+# ==============================================================================
+# Secrets & API keys (NEVER committed to GitHub!)
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Personal user configuration & private self-learning brain
+ace_config.json
+data/*
+!data/.gitkeep
+
+# Local video media, generated covers & posting reports
+videos/*.mp4
+videos/*.mov
+videos/*.mkv
+videos/*.webm
+videos/*.jpg
+videos/*.jpeg
+videos/*.png
+videos/*_upload_pack.txt
+videos/*_cover*
+!videos/PUT_YOUR_VIDEOS_HERE.txt
+reports/
+*.log
+
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
