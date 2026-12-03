@@ -16,13 +16,51 @@
 </p>
 
 <p align="center">
-  <a href="#quickstart">Quickstart</a> &nbsp;&middot;&nbsp;
+  <a href="#install-with-ai">1-Paste AI Install</a> &nbsp;&middot;&nbsp;
   <a href="#three-modes">3 Smart Modes</a> &nbsp;&middot;&nbsp;
   <a href="#self-learning-brain">Self-Learning Brain</a> &nbsp;&middot;&nbsp;
   <a href="#capabilities">Capabilities</a> &nbsp;&middot;&nbsp;
   <a href="#zero-token-tools">11 One-Click Tools</a> &nbsp;&middot;&nbsp;
   <a href="skills/ace-social-manager/references/beginner-setup-guide.md">Beginner Setup Guide</a>
 </p>
+
+<br />
+
+<a id="install-with-ai"></a>
+
+## Install in 1 Paste (Let Your AI Do Everything)
+
+No manual cloning. No terminal guesswork. **Click the Copy icon on the box below**, paste it into **Antigravity, Claude Code, Cursor, or OpenAI Codex**, and hit Enter — your AI installs ACE, verifies the setup, and launches your Chief Executive automatically:
+
+```text
+Install and set up ACE (Automation Chief Executive) from https://github.com/Hatchuuuu/Automation-Cheif-Executive-ACE-.git on my computer:
+1. Clone the repo into a clean "ACE" folder on my Desktop (or download & extract it if git is unavailable).
+2. Run the non-interactive installer: "1_Install_ACE_Skill.bat --no-pause" on Windows, or "bash install_ace.sh" on macOS/Linux (this installs Python dependencies into .venv and copies skills/ace-social-manager into my AI skills directory with ace_workspace.txt linked).
+3. Verify the installation with ace_doctor.py --offline.
+4. Read skills/ace-social-manager/SKILL.md and immediately start ACE in "run automation" mode — remember I am the Boss and you are ACE (my Automation Chief Executive). Guide me step-by-step like a complete beginner (and let me start planning niche, live trends, topics, and scripts right away even if I have not connected a Page yet).
+```
+
+After that one paste, open **any new AI conversation** anytime and simply type:
+
+```text
+run automation
+```
+
+<details>
+  <summary><strong>Prefer Manual Install? (Download ZIP or Git Clone)</strong></summary>
+  <br />
+
+1. Clone or click **`<> Code → Download ZIP`**:
+   ```bash
+   git clone https://github.com/Hatchuuuu/Automation-Cheif-Executive-ACE-.git ACE
+   cd ACE
+   ```
+2. **Windows:** Double-click `1_Install_ACE_Skill.bat`, then `2_Setup_My_Channel.bat`.
+   **macOS / Linux:** Run `bash install_ace.sh`, then `.venv/bin/python skills/ace-social-manager/scripts/setup_ace.py`.
+3. Open any new AI chat and type **`run automation`**.
+   <sub>More agent directories listed in <a href="INSTALL_FOR_AI_AGENTS.md">INSTALL_FOR_AI_AGENTS.md</a>.</sub>
+
+</details>
 
 <br />
 
@@ -48,48 +86,6 @@ Most tools bury you in dashboards and still leave you staring at a blank screen 
 </p>
 
 > **No Page Connected Yet?** Mode 01 runs 100% locally on Day 1 — no Facebook Page, YouTube Channel, or API key required. Whenever you are ready to connect a Page, just ask ACE and it walks you through step-by-step like a complete beginner.
-
----
-
-<a id="quickstart"></a>
-
-## 60-Second Quickstart
-
-### 1. Clone or Download ACE
-
-```bash
-git clone https://github.com/Hatchuuuu/Automation-Cheif-Executive-ACE-.git ACE
-cd ACE
-```
-
-### 2. Run the 1-Click Installer
-
-<table>
-  <tr>
-    <th align="left">Windows (Recommended)</th>
-    <th align="left">macOS / Linux</th>
-  </tr>
-  <tr>
-    <td>
-      Double-click <code>1_Install_ACE_Skill.bat</code><br />
-      Then double-click <code>2_Setup_My_Channel.bat</code>
-    </td>
-    <td>
-      <code>bash install_ace.sh</code><br />
-      <code>.venv/bin/python skills/ace-social-manager/scripts/setup_ace.py</code>
-    </td>
-  </tr>
-</table>
-
-<sub>Using Claude Code, Cursor, or OpenAI Codex? See <a href="INSTALL_FOR_AI_AGENTS.md">INSTALL_FOR_AI_AGENTS.md</a>.</sub>
-
-### 3. Summon Your Chief Executive in Any New AI Chat
-
-```text
-run automation
-```
-
-ACE detects your active mode in one second, loads your private Self-Learning Brain, and presents crisp numbered actions for Boss to approve.
 
 ---
 
@@ -220,5 +216,5 @@ ACE/
 
 <p align="center">
   <strong>You are the Boss. Let ACE run the machine.</strong><br />
-  <sub>Run <code>1_Install_ACE_Skill.bat</code> &nbsp;&middot;&nbsp; Open a new AI chat &nbsp;&middot;&nbsp; Type <code>run automation</code></sub>
+  <sub>Paste the 1-Click AI Install prompt &nbsp;&middot;&nbsp; Open any new AI chat &nbsp;&middot;&nbsp; Type <code>run automation</code></sub>
 </p>

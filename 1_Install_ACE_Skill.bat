@@ -3,6 +3,9 @@ setlocal
 title ACE - 1-Click Skill & Environment Installer
 cd /d "%~dp0"
 
+set "NO_PAUSE=0"
+if /I "%~1"=="--no-pause" set "NO_PAUSE=1"
+
 echo ====================================================================
 echo   ACE (Automation Chief Executive) - 1-Click Installer
 echo ====================================================================
@@ -14,7 +17,7 @@ if errorlevel 1 (
     echo            Download Python 3.11+ from https://www.python.org/downloads/
     echo            IMPORTANT: Check the box "Add Python to PATH" during install!
     echo.
-    pause
+    if "%NO_PAUSE%"=="0" pause
     exit /b 1
 )
 
@@ -38,6 +41,15 @@ if not exist "%USERPROFILE%\.agents\skills" mkdir "%USERPROFILE%\.agents\skills"
 xcopy /E /I /Y /Q "%~dp0skills\ace-social-manager" "%SKILL_DST%" >nul
 > "%SKILL_DST%\ace_workspace.txt" echo %~dp0
 echo       [OK] Installed to: %SKILL_DST%
+
+rem Also sync into Claude Code, Cursor, or Codex skill folders if present on this PC
+for %%D in (".claude\skills" ".cursor\skills" ".codex\skills") do (
+    if exist "%USERPROFILE%\%%~D" (
+        xcopy /E /I /Y /Q "%~dp0skills\ace-social-manager" "%USERPROFILE%\%%~D\ace-social-manager" >nul
+        > "%USERPROFILE%\%%~D\ace-social-manager\ace_workspace.txt" echo %~dp0
+        echo       [OK] Also synced to: %USERPROFILE%\%%~D\ace-social-manager
+    )
+)
 echo       [OK] Linked workspace: %~dp0
 
 echo.
@@ -51,8 +63,7 @@ if exist ".venv\Scripts\python.exe" (
 echo.
 echo ====================================================================
 echo   INSTALL COMPLETE!
-echo   Next steps:
-echo     1. Double-click  2_Setup_My_Channel.bat  (takes 1 minute!)
-echo     2. Open any new AI chat and type:  run automation
+echo   You are the Boss. ACE is your Chief Executive.
+echo   Open any new AI chat and type:  run automation
 echo ====================================================================
-pause
+if "%NO_PAUSE%"=="0" pause

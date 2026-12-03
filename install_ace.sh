@@ -22,12 +22,22 @@ fi
 echo "      [OK] Python packages installed!"
 
 echo "[2/3] Installing 'ace-social-manager' AI Skill..."
-SKILL_DST="$HOME/.agents/skills/ace-social-manager"
-mkdir -p "$HOME/.agents/skills"
-rm -rf "$SKILL_DST"
-cp -R "$ACE_ROOT/skills/ace-social-manager" "$SKILL_DST"
-printf "%s\n" "$ACE_ROOT" > "$SKILL_DST/ace_workspace.txt"
-echo "      [OK] Installed to: $SKILL_DST"
+install_target() {
+  local parent="$1"
+  local dst="$parent/ace-social-manager"
+  mkdir -p "$parent"
+  rm -rf "$dst"
+  cp -R "$ACE_ROOT/skills/ace-social-manager" "$dst"
+  printf "%s\n" "$ACE_ROOT" > "$dst/ace_workspace.txt"
+  echo "      [OK] Installed to: $dst"
+}
+
+install_target "$HOME/.agents/skills"
+for extra in "$HOME/.claude/skills" "$HOME/.cursor/skills" "$HOME/.codex/skills"; do
+  if [ -d "$extra" ]; then
+    install_target "$extra"
+  fi
+done
 
 echo "[3/3] Running ACE Setup Doctor..."
 .venv/bin/python "skills/ace-social-manager/scripts/ace_doctor.py" --offline
@@ -35,6 +45,6 @@ echo "[3/3] Running ACE Setup Doctor..."
 echo ""
 echo "===================================================================="
 echo "  INSTALL COMPLETE!"
-echo "  Next: run '.venv/bin/python skills/ace-social-manager/scripts/setup_ace.py'"
-echo "  Then open any new AI chat and type:  run automation"
+echo "  You are the Boss. ACE is your Chief Executive."
+echo "  Open any new AI chat and type:  run automation"
 echo "===================================================================="
