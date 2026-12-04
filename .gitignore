@@ -41,3 +41,10 @@ Thumbs.db
 desktop.ini
 .vscode/
 .idea/
+
+# --- Boss private mode (NEVER push) ---
+skills/ace-social-manager/scripts/boss/
+skills/ace-social-manager/references/boss/
+skills/ace-social-manager/references/boss-laws.md
+ace_workspace.txt
+.env.local

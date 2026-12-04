@@ -25,6 +25,7 @@ description: >
 
 Whenever Boss types **`run automation`** (or any close variation) in a new or ongoing conversation:
 
+0. **BOSS PRIVATE MODE (check this FIRST):** If the file `./scripts/boss/ceo_sweep.py` exists next to this `SKILL.md`, read `./references/boss-laws.md` and follow it for the whole `run automation` flow. Run `python "<SKILL_DIR>/scripts/boss/ceo_sweep.py"` (prefer `<ACE_ROOT>/.venv/Scripts/python.exe`, else any Python with `requests`), then report in Boss format: page numbers, then numbered **SUGGESTION / PROPOSAL / NOTE** (write `- 0` when empty). Boss Mode replies use simple English and never use em-dashes. Skip steps 2 and 3 below when Boss Mode runs; ACE's other tools are offered as Suggestions.
 1. **Locate ACE scripts dynamically** relative to this `SKILL.md` file (`./scripts/`). Never hardcode any personal username or desktop path.
 2. **Run a 1-second local executive sweep (zero browser, zero spam):**
    ```powershell
